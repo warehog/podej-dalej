@@ -40,9 +40,10 @@ const Header = () => {
                             value={i18n.language}
                             onChange={handleChange}
                             variant="standard"
+
                         >
-                            <MenuItem value="en">🇺🇸 English</MenuItem>
                             <MenuItem value="pl-PL">🇵🇱 Polski</MenuItem>
+                            <MenuItem value="en">🇺🇸 English</MenuItem>
                         </Select>
                     </FormControl>
                 </Toolbar>
